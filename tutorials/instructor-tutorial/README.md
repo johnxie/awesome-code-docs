@@ -72,8 +72,8 @@ flowchart LR
 ## Current Snapshot (auto-updated)
 
 - repository: [`instructor-ai/instructor`](https://github.com/instructor-ai/instructor)
-- stars: about **14.1k**
-- GitHub release reference: [`v1.17.0`](https://github.com/instructor-ai/instructor/releases/tag/v1.17.0) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **14.2k**
+- GitHub release reference: [`v1.18.0`](https://github.com/instructor-ai/instructor/releases/tag/v1.18.0) (checked 2026-11-30; release metadata on GitHub)
 
 ## Chapter Guide
 

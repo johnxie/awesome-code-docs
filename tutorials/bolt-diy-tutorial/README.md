@@ -26,8 +26,8 @@ Most bolt.diy guides stop at setup. This track is for engineers and teams that w
 ## Current Snapshot (auto-updated)
 
 - repository: [`stackblitz-labs/bolt.diy`](https://github.com/stackblitz-labs/bolt.diy)
-- stars: about **20.1k**
-- GitHub release reference: [`v1.0.3`](https://github.com/stackblitz-labs/bolt.diy/releases/tag/v1.0.3) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **20.2k**
+- GitHub release reference: [`v1.0.3`](https://github.com/stackblitz-labs/bolt.diy/releases/tag/v1.0.3) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

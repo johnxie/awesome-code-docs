@@ -28,8 +28,8 @@ This tutorial focuses on those outcomes.
 ## Current Snapshot (auto-updated)
 
 - repository: [`cline/cline`](https://github.com/cline/cline)
-- stars: about **71.9k**
-- GitHub release reference: [`v4.1.27`](https://github.com/cline/cline/releases/tag/v4.1.27) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **72k**
+- GitHub release reference: [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) (checked 2026-11-30; release metadata on GitHub)
 
 ## Cline Operating Model
 

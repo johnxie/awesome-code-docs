@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`googleapis/genai-toolbox`](https://github.com/googleapis/genai-toolbox)
-- stars: about **16.9k**
-- GitHub release reference: [`v1.18.0`](https://github.com/googleapis/genai-toolbox/releases/tag/v1.18.0) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **17k**
+- GitHub release reference: [`v1.18.0`](https://github.com/googleapis/genai-toolbox/releases/tag/v1.18.0) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`Kilo-Org/kilocode`](https://github.com/Kilo-Org/kilocode)
-- stars: about **28.1k**
-- GitHub release reference: [`v7.8.32`](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.32) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **28.2k**
+- GitHub release reference: [`v7.8.40`](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

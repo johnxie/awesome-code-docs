@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`block/goose`](https://github.com/block/goose)
-- stars: about **56.9k**
-- GitHub release reference: [`v1.60.2`](https://github.com/block/goose/releases/tag/v1.60.2) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **57.2k**
+- GitHub release reference: [`v1.61.1`](https://github.com/block/goose/releases/tag/v1.61.1) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

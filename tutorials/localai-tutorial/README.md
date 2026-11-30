@@ -83,8 +83,8 @@ flowchart TD
 ## Current Snapshot (auto-updated)
 
 - repository: [`mudler/LocalAI`](https://github.com/mudler/LocalAI)
-- stars: about **50.5k**
-- GitHub release reference: [`v5.0.1`](https://github.com/mudler/LocalAI/releases/tag/v5.0.1) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **50.6k**
+- GitHub release reference: [`v5.1.1`](https://github.com/mudler/LocalAI/releases/tag/v5.1.1) (checked 2026-11-30; release metadata on GitHub)
 
 ## Chapter Guide
 

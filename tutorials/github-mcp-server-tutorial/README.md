@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`github/github-mcp-server`](https://github.com/github/github-mcp-server)
-- stars: about **34.7k**
-- GitHub release reference: [`v2.2.0`](https://github.com/github/github-mcp-server/releases/tag/v2.2.0) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **34.9k**
+- GitHub release reference: [`v2.3.0`](https://github.com/github/github-mcp-server/releases/tag/v2.3.0) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

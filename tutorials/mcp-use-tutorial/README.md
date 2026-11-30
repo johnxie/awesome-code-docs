@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`mcp-use/mcp-use`](https://github.com/mcp-use/mcp-use)
 - stars: about **11k**
-- GitHub release reference: [`mcp-use@2.12.9`](https://github.com/mcp-use/mcp-use/releases/tag/mcp-use@2.12.9) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`mcp-use@2.12.10`](https://github.com/mcp-use/mcp-use/releases/tag/mcp-use@2.12.10) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`ChromeDevTools/chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-- stars: about **59k**
-- GitHub release reference: [`chrome-devtools-mcp-v1.13.0`](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.13.0) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **60k**
+- GitHub release reference: [`chrome-devtools-mcp-v1.14.0`](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.14.0) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

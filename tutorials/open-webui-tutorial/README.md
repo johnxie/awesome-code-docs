@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`open-webui/open-webui`](https://github.com/open-webui/open-webui)
-- stars: about **159k**
-- GitHub release reference: [`v0.13.4`](https://github.com/open-webui/open-webui/releases/tag/v0.13.4) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **160k**
+- GitHub release reference: [`v0.13.5`](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

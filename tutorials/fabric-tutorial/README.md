@@ -50,7 +50,7 @@ This track focuses on:
 
 - repository: [`danielmiessler/fabric`](https://github.com/danielmiessler/fabric)
 - stars: about **44.8k**
-- GitHub release reference: [`v1.4.582`](https://github.com/danielmiessler/fabric/releases/tag/v1.4.582) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`v1.4.585`](https://github.com/danielmiessler/fabric/releases/tag/v1.4.585) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

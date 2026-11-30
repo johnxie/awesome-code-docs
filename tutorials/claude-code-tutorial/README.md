@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`anthropics/claude-code`](https://github.com/anthropics/claude-code)
-- stars: about **157k**
-- GitHub release reference: [`v2.1.330`](https://github.com/anthropics/claude-code/releases/tag/v2.1.330) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **158k**
+- GitHub release reference: [`v2.1.333`](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

@@ -77,8 +77,8 @@ flowchart TD
 ## Current Snapshot (auto-updated)
 
 - repository: [`CopilotKit/CopilotKit`](https://github.com/CopilotKit/CopilotKit)
-- stars: about **38.9k**
-- GitHub release reference: [`v1.90.1`](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.1) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **39.1k**
+- GitHub release reference: [`v1.90.2`](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2) (checked 2026-11-30; release metadata on GitHub)
 
 ## What's New in 2025
 

@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`QwenLM/Qwen-Agent`](https://github.com/QwenLM/Qwen-Agent)
 - stars: about **17.3k**
-- GitHub release reference: [`v0.0.26`](https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`v0.0.26`](https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

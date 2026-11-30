@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`github/copilot-cli`](https://github.com/github/copilot-cli)
 - stars: about **11.5k**
-- GitHub release reference: [`v1.0.114`](https://github.com/github/copilot-cli/releases/tag/v1.0.114) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`v1.0.117`](https://github.com/github/copilot-cli/releases/tag/v1.0.117) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

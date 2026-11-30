@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`mistralai/mistral-vibe`](https://github.com/mistralai/mistral-vibe)
 - stars: about **5.5k**
-- GitHub release reference: [`v3.1.4`](https://github.com/mistralai/mistral-vibe/releases/tag/v3.1.4) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`v3.1.5`](https://github.com/mistralai/mistral-vibe/releases/tag/v3.1.5) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`browser-use/browser-use`](https://github.com/browser-use/browser-use)
 - stars: about **122k**
-- GitHub release reference: [`1.0.8`](https://github.com/browser-use/browser-use/releases/tag/1.0.8) (checked 2026-11-23; release metadata on GitHub)
+- GitHub release reference: [`1.0.10`](https://github.com/browser-use/browser-use/releases/tag/1.0.10) (checked 2026-11-30; release metadata on GitHub)
 
 ## Mental Model
 

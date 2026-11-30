@@ -80,8 +80,8 @@ Welcome to your journey through production ML deployment! This tutorial explores
 ## Current Snapshot (auto-updated)
 
 - repository: [`bentoml/BentoML`](https://github.com/bentoml/BentoML)
-- stars: about **8.9k**
-- GitHub release reference: [`v1.4.40`](https://github.com/bentoml/BentoML/releases/tag/v1.4.40) (checked 2026-11-23; release metadata on GitHub)
+- stars: about **9k**
+- GitHub release reference: [`v1.4.40`](https://github.com/bentoml/BentoML/releases/tag/v1.4.40) (checked 2026-11-30; release metadata on GitHub)
 
 ## What You Will Learn
 
