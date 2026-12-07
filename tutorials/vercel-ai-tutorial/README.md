@@ -26,8 +26,8 @@ The AI SDK is one of the most widely used TypeScript toolkits for shipping moder
 ## Current Snapshot (auto-updated)
 
 - repository: [`vercel/ai`](https://github.com/vercel/ai)
-- stars: about **28.3k**
-- GitHub release reference: [`@ai-sdk/vue@2.0.295`](https://github.com/vercel/ai/releases/tag/@ai-sdk/vue@2.0.295) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **28.4k**
+- GitHub release reference: [`@ai-sdk/zai@3.0.64`](https://github.com/vercel/ai/releases/tag/@ai-sdk/zai@3.0.64) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

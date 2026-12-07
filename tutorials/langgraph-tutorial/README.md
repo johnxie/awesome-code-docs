@@ -76,8 +76,8 @@ Welcome to your journey through stateful multi-actor applications! This tutorial
 ## Current Snapshot (auto-updated)
 
 - repository: [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph)
-- stars: about **45.6k**
-- GitHub release reference: [`cli==0.4.44`](https://github.com/langchain-ai/langgraph/releases/tag/cli==0.4.44) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **46k**
+- GitHub release reference: [`cli==0.5.0`](https://github.com/langchain-ai/langgraph/releases/tag/cli==0.5.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## What You Will Learn
 

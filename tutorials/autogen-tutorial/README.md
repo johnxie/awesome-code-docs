@@ -77,7 +77,7 @@ Welcome to your journey through multi-agent AI systems! This tutorial explores h
 
 - repository: [`microsoft/autogen`](https://github.com/microsoft/autogen)
 - stars: about **62k**
-- GitHub release reference: [`python-v0.7.5`](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`python-v0.7.5`](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) (checked 2026-12-07; release metadata on GitHub)
 - status: **archived**
 
 ## What You Will Learn

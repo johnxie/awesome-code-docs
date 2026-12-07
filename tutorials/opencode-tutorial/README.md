@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`anomalyco/opencode`](https://github.com/anomalyco/opencode)
-- stars: about **230k**
-- GitHub release reference: [`v1.19.6`](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **232k**
+- GitHub release reference: [`v2.4.5`](https://github.com/anomalyco/opencode/releases/tag/v2.4.5) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

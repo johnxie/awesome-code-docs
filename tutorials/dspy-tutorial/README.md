@@ -71,8 +71,8 @@ flowchart TD
 ## Current Snapshot (auto-updated)
 
 - repository: [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy)
-- stars: about **39.3k**
-- GitHub release reference: [`3.5.0`](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **39.4k**
+- GitHub release reference: [`3.5.0`](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Core Concepts
 

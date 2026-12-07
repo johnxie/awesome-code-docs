@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`strands-agents/sdk-python`](https://github.com/strands-agents/sdk-python)
-- stars: about **9.3k**
-- GitHub release reference: [`harness-cli/v0.6.1`](https://github.com/strands-agents/sdk-python/releases/tag/harness-cli/v0.6.1) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **9.4k**
+- GitHub release reference: [`harness-cli/v0.7.0`](https://github.com/strands-agents/sdk-python/releases/tag/harness-cli/v0.7.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

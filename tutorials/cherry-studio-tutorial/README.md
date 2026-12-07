@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`CherryHQ/cherry-studio`](https://github.com/CherryHQ/cherry-studio)
-- stars: about **54k**
-- GitHub release reference: [`v2.2.6`](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.6) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **54.2k**
+- GitHub release reference: [`v2.2.6`](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.6) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

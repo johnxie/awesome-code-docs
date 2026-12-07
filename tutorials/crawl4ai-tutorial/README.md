@@ -32,8 +32,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`unclecode/crawl4ai`](https://github.com/unclecode/crawl4ai)
-- stars: about **88.2k**
-- GitHub release reference: [`v0.9.6`](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **88.6k**
+- GitHub release reference: [`v0.9.6`](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

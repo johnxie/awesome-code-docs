@@ -29,8 +29,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`Fission-AI/OpenSpec`](https://github.com/Fission-AI/OpenSpec)
-- stars: about **76.1k**
-- GitHub release reference: [`v2.2.0`](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **76.6k**
+- GitHub release reference: [`v2.3.0`](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

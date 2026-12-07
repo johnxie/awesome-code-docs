@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`Nano-Collective/nanocoder`](https://github.com/Nano-Collective/nanocoder)
 - stars: about **2.6k**
-- GitHub release reference: [`v1.32.0`](https://github.com/Nano-Collective/nanocoder/releases/tag/v1.32.0) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`v1.32.0`](https://github.com/Nano-Collective/nanocoder/releases/tag/v1.32.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

@@ -35,8 +35,8 @@ Unlike ephemeral chatbot wrappers, Hermes is built around three design principle
 ## Current Snapshot (auto-updated)
 
 - repository: [`nousresearch/hermes-agent`](https://github.com/nousresearch/hermes-agent)
-- stars: about **267k**
-- GitHub release reference: [`v0.23.5`](https://github.com/nousresearch/hermes-agent/releases/tag/v0.23.5) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **269k**
+- GitHub release reference: [`v0.23.6`](https://github.com/nousresearch/hermes-agent/releases/tag/v0.23.6) (checked 2026-12-07; release metadata on GitHub)
 
 ## Who Should Read This Tutorial
 

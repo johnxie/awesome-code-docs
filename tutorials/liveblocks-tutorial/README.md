@@ -64,7 +64,7 @@ graph TB
 
 - repository: [`liveblocks/liveblocks`](https://github.com/liveblocks/liveblocks)
 - stars: about **4.8k**
-- GitHub release reference: [`v3.25.2`](https://github.com/liveblocks/liveblocks/releases/tag/v3.25.2) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`v3.25.2`](https://github.com/liveblocks/liveblocks/releases/tag/v3.25.2) (checked 2026-12-07; release metadata on GitHub)
 
 ## Core Capabilities
 

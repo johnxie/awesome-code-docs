@@ -44,8 +44,8 @@ The **Model Context Protocol (MCP) Python SDK** is the official Python implement
 ## Current Snapshot (auto-updated)
 
 - repository: [`modelcontextprotocol/python-sdk`](https://github.com/modelcontextprotocol/python-sdk)
-- stars: about **25k**
-- GitHub release reference: [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **25.1k**
+- GitHub release reference: [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`Mintplex-Labs/anything-llm`](https://github.com/Mintplex-Labs/anything-llm)
-- stars: about **68.8k**
-- GitHub release reference: [`v1.20.0`](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **69k**
+- GitHub release reference: [`v1.20.0`](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

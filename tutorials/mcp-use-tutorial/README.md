@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`mcp-use/mcp-use`](https://github.com/mcp-use/mcp-use)
-- stars: about **11k**
-- GitHub release reference: [`mcp-use@2.12.10`](https://github.com/mcp-use/mcp-use/releases/tag/mcp-use@2.12.10) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **11.1k**
+- GitHub release reference: [`mcp-use@2.13.1`](https://github.com/mcp-use/mcp-use/releases/tag/mcp-use@2.13.1) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

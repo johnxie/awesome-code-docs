@@ -76,8 +76,8 @@ Welcome to your journey through modern product analytics! This tutorial explores
 ## Current Snapshot (auto-updated)
 
 - repository: [`PostHog/posthog`](https://github.com/PostHog/posthog)
-- stars: about **41.3k**
-- GitHub release reference: [`desktop-v0.61.1150`](https://github.com/PostHog/posthog/releases/tag/desktop-v0.61.1150) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **41.4k**
+- GitHub release reference: [`desktop-v0.61.1180`](https://github.com/PostHog/posthog/releases/tag/desktop-v0.61.1180) (checked 2026-12-07; release metadata on GitHub)
 
 ## What You Will Learn
 

@@ -40,8 +40,8 @@ LobeChat is an open-source AI chat framework that enables you to build and deplo
 ## Current Snapshot (auto-updated)
 
 - repository: [`lobehub/lobe-chat`](https://github.com/lobehub/lobe-chat)
-- stars: about **86.3k**
-- GitHub release reference: [`v2.3.6`](https://github.com/lobehub/lobe-chat/releases/tag/v2.3.6) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **86.5k**
+- GitHub release reference: [`v2.3.7`](https://github.com/lobehub/lobe-chat/releases/tag/v2.3.7) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

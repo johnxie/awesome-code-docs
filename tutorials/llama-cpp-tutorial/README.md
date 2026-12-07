@@ -80,8 +80,8 @@ flowchart TD
 ## Current Snapshot (auto-updated)
 
 - repository: [`ggerganov/llama.cpp`](https://github.com/ggerganov/llama.cpp)
-- stars: about **137k**
-- GitHub release reference: [`v1.1.0`](https://github.com/ggerganov/llama.cpp/releases/tag/v1.1.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **138k**
+- GitHub release reference: [`v1.1.1`](https://github.com/ggerganov/llama.cpp/releases/tag/v1.1.1) (checked 2026-12-07; release metadata on GitHub)
 
 ## Chapter Guide
 

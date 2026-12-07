@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`superset-sh/superset`](https://github.com/superset-sh/superset)
-- stars: about **17k**
-- GitHub release reference: [`desktop-v2.0.12`](https://github.com/superset-sh/superset/releases/tag/desktop-v2.0.12) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **17.3k**
+- GitHub release reference: [`desktop-v2.0.15`](https://github.com/superset-sh/superset/releases/tag/desktop-v2.0.15) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

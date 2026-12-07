@@ -53,8 +53,8 @@ This comprehensive tutorial will guide you through Meilisearch, a powerful searc
 ## Current Snapshot (auto-updated)
 
 - repository: [`meilisearch/meilisearch`](https://github.com/meilisearch/meilisearch)
-- stars: about **60.1k**
-- GitHub release reference: [`v1.59.0`](https://github.com/meilisearch/meilisearch/releases/tag/v1.59.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **60.2k**
+- GitHub release reference: [`v1.60.0`](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## 📚 Tutorial Chapters
 

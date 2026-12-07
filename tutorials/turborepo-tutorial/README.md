@@ -84,7 +84,7 @@ Welcome to your journey through high-performance monorepo development! This tuto
 
 - repository: [`vercel/turborepo`](https://github.com/vercel/turborepo)
 - stars: about **31.4k**
-- GitHub release reference: [`v2.11.13`](https://github.com/vercel/turborepo/releases/tag/v2.11.13) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`v2.11.14`](https://github.com/vercel/turborepo/releases/tag/v2.11.14) (checked 2026-12-07; release metadata on GitHub)
 
 ## What You Will Learn
 

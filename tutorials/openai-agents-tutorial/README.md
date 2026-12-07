@@ -75,8 +75,8 @@ Welcome to your journey through the OpenAI Agents SDK! This tutorial takes you f
 ## Current Snapshot (auto-updated)
 
 - repository: [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python)
-- stars: about **31k**
-- GitHub release reference: [`v0.26.1`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **31.1k**
+- GitHub release reference: [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) (checked 2026-12-07; release metadata on GitHub)
 
 ## What You Will Learn
 

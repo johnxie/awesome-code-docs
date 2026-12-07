@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`modelcontextprotocol/ext-apps`](https://github.com/modelcontextprotocol/ext-apps)
 - stars: about **3.2k**
-- GitHub release reference: [`v2.1.0`](https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.1.0) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`v2.1.0`](https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.1.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

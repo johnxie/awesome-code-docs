@@ -41,7 +41,7 @@ This tutorial covers n8n's integration with the Model Context Protocol (MCP) —
 
 - repository: [`n8n-io/n8n`](https://github.com/n8n-io/n8n)
 - stars: about **213k**
-- GitHub release reference: [`n8n@2.49.9`](https://github.com/n8n-io/n8n/releases/tag/n8n@2.49.9) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`n8n@3.4.5`](https://github.com/n8n-io/n8n/releases/tag/n8n@3.4.5) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

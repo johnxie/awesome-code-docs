@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`charmbracelet/crush`](https://github.com/charmbracelet/crush)
-- stars: about **29.2k**
-- GitHub release reference: [`v0.104.0`](https://github.com/charmbracelet/crush/releases/tag/v0.104.0) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **29.3k**
+- GitHub release reference: [`v0.105.0`](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

@@ -42,8 +42,8 @@ ElizaOS is an open-source framework for building, deploying, and managing autono
 ## Current Snapshot (auto-updated)
 
 - repository: [`elizaOS/eliza`](https://github.com/elizaOS/eliza)
-- stars: about **19.9k**
-- GitHub release reference: [`v2.0.5`](https://github.com/elizaOS/eliza/releases/tag/v2.0.5) (checked 2026-11-30; release metadata on GitHub)
+- stars: about **20k**
+- GitHub release reference: [`v2.0.5`](https://github.com/elizaOS/eliza/releases/tag/v2.0.5) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

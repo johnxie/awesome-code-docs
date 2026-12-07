@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`awslabs/mcp`](https://github.com/awslabs/mcp)
 - stars: about **10k**
-- GitHub release reference: [`2026.11.20261130175304`](https://github.com/awslabs/mcp/releases/tag/2026.11.20261130175304) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`2026.12.20261203101533`](https://github.com/awslabs/mcp/releases/tag/2026.12.20261203101533) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 

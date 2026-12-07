@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`open-webui/open-webui`](https://github.com/open-webui/open-webui)
 - stars: about **160k**
-- GitHub release reference: [`v0.13.5`](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) (checked 2026-11-30; release metadata on GitHub)
+- GitHub release reference: [`v0.13.5`](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) (checked 2026-12-07; release metadata on GitHub)
 
 ## Mental Model
 
