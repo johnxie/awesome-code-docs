@@ -43,7 +43,7 @@ OpenClaw is an open-source, self-hosted personal AI assistant that connects to t
 
 - repository: [`openclaw/openclaw`](https://github.com/openclaw/openclaw)
 - stars: about **396k**
-- GitHub release reference: [`v2026.12.4`](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`v2026.12.11`](https://github.com/openclaw/openclaw/releases/tag/v2026.12.11) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

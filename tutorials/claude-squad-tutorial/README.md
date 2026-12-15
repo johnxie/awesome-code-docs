@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`smtg-ai/claude-squad`](https://github.com/smtg-ai/claude-squad)
-- stars: about **8.9k**
-- GitHub release reference: [`v1.0.20`](https://github.com/smtg-ai/claude-squad/releases/tag/v1.0.20) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **9k**
+- GitHub release reference: [`v1.0.20`](https://github.com/smtg-ai/claude-squad/releases/tag/v1.0.20) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

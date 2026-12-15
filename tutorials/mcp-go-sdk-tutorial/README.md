@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`modelcontextprotocol/go-sdk`](https://github.com/modelcontextprotocol/go-sdk)
-- stars: about **5.4k**
-- GitHub release reference: [`v1.9.1`](https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **5.5k**
+- GitHub release reference: [`v1.9.1`](https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

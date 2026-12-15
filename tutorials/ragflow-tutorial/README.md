@@ -48,8 +48,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`infiniflow/ragflow`](https://github.com/infiniflow/ragflow)
-- stars: about **95.3k**
-- GitHub release reference: [`v1.1.0`](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **95.5k**
+- GitHub release reference: [`v1.1.0`](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

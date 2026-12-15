@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`BloopAI/vibe-kanban`](https://github.com/BloopAI/vibe-kanban)
-- stars: about **28.9k**
-- GitHub release reference: [`v0.1.48.1796459290`](https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.48.1796459290) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **29k**
+- GitHub release reference: [`v0.1.48.1796459290`](https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.48.1796459290) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

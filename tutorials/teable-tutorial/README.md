@@ -128,7 +128,7 @@ Ready to begin? Start with [Chapter 1: System Overview](01-system-overview.md).
 
 - repository: [`teableio/teable`](https://github.com/teableio/teable)
 - stars: about **22.1k**
-- GitHub release reference: [`release.2026-12-06T21-15-34Z.4209`](https://github.com/teableio/teable/releases/tag/release.2026-12-06T21-15-34Z.4209) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`release.2026-12-14T05-09-39Z.4324`](https://github.com/teableio/teable/releases/tag/release.2026-12-14T05-09-39Z.4324) (checked 2026-12-15; release metadata on GitHub)
 
 ## What You Will Learn
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`steveyegge/beads`](https://github.com/steveyegge/beads)
-- stars: about **29.5k**
-- GitHub release reference: [`v1.3.4`](https://github.com/steveyegge/beads/releases/tag/v1.3.4) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **29.6k**
+- GitHub release reference: [`v1.4.0`](https://github.com/steveyegge/beads/releases/tag/v1.4.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

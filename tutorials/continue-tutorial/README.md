@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`continuedev/continue`](https://github.com/continuedev/continue)
-- stars: about **36.6k**
-- GitHub release reference: [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **36.7k**
+- GitHub release reference: [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

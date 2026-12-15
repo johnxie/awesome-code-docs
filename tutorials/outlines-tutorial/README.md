@@ -42,8 +42,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`dottxt-ai/outlines`](https://github.com/dottxt-ai/outlines)
-- stars: about **16k**
-- GitHub release reference: [`1.3.3`](https://github.com/dottxt-ai/outlines/releases/tag/1.3.3) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **16.1k**
+- GitHub release reference: [`1.3.3`](https://github.com/dottxt-ai/outlines/releases/tag/1.3.3) (checked 2026-12-15; release metadata on GitHub)
 
 ## What You Will Learn
 

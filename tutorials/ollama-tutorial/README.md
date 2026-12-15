@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`ollama/ollama`](https://github.com/ollama/ollama)
 - stars: about **190k**
-- GitHub release reference: [`v0.40.21`](https://github.com/ollama/ollama/releases/tag/v0.40.21) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`v0.40.22`](https://github.com/ollama/ollama/releases/tag/v0.40.22) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

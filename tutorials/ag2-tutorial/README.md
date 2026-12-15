@@ -86,7 +86,7 @@ flowchart TD
 
 - repository: [`ag2ai/ag2`](https://github.com/ag2ai/ag2)
 - stars: about **5.1k**
-- GitHub release reference: [`v1.4.1`](https://github.com/ag2ai/ag2/releases/tag/v1.4.1) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`v1.4.2`](https://github.com/ag2ai/ag2/releases/tag/v1.4.2) (checked 2026-12-15; release metadata on GitHub)
 
 ## Core Concepts
 

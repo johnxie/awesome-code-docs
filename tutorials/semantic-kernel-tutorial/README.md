@@ -86,7 +86,7 @@ flowchart TD
 
 - repository: [`microsoft/semantic-kernel`](https://github.com/microsoft/semantic-kernel)
 - stars: about **28.9k**
-- GitHub release reference: [`dotnet-1.83.0`](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`python-1.48.0`](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## Chapter Guide
 

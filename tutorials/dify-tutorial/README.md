@@ -136,7 +136,7 @@ Ready to begin? Start with [Chapter 1: System Overview](01-system-overview.md).
 
 - repository: [`langgenius/dify`](https://github.com/langgenius/dify)
 - stars: about **163k**
-- GitHub release reference: [`1.20.0`](https://github.com/langgenius/dify/releases/tag/1.20.0) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`1.21.0`](https://github.com/langgenius/dify/releases/tag/1.21.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## What You Will Learn
 

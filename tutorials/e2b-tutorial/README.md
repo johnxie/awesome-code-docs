@@ -32,7 +32,7 @@ This track focuses on:
 
 - repository: [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B)
 - stars: about **15.2k**
-- GitHub release reference: [`@e2b/code-interpreter-python@2.11.14`](https://github.com/e2b-dev/E2B/releases/tag/@e2b/code-interpreter-python@2.11.14) (checked 2026-12-07; release metadata on GitHub)
+- GitHub release reference: [`e2b@2.68.0`](https://github.com/e2b-dev/E2B/releases/tag/e2b@2.68.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

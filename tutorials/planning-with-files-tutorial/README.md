@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`OthmanAdi/planning-with-files`](https://github.com/OthmanAdi/planning-with-files)
-- stars: about **28.4k**
-- GitHub release reference: [`v3.30.0`](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.30.0) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **28.6k**
+- GitHub release reference: [`v3.32.1`](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.32.1) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

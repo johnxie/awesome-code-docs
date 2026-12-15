@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`ComposioHQ/composio`](https://github.com/ComposioHQ/composio)
-- stars: about **31.5k**
-- GitHub release reference: [`@composio/cli@0.6.5`](https://github.com/ComposioHQ/composio/releases/tag/@composio/cli@0.6.5) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **31.6k**
+- GitHub release reference: [`@composio/cli@0.6.7`](https://github.com/ComposioHQ/composio/releases/tag/@composio/cli@0.6.7) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

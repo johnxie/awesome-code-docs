@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`langfuse/langfuse`](https://github.com/langfuse/langfuse)
-- stars: about **38.3k**
-- GitHub release reference: [`v4.94.0`](https://github.com/langfuse/langfuse/releases/tag/v4.94.0) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **38.6k**
+- GitHub release reference: [`v4.98.0`](https://github.com/langfuse/langfuse/releases/tag/v4.98.0) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`daytonaio/daytona`](https://github.com/daytonaio/daytona)
-- stars: about **71.2k**
-- GitHub release reference: [`v0.190.0`](https://github.com/daytonaio/daytona/releases/tag/v0.190.0) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **71.1k**
+- GitHub release reference: [`v0.190.0`](https://github.com/daytonaio/daytona/releases/tag/v0.190.0) (checked 2026-12-15; release metadata on GitHub)
 - status: **archived**
 
 ## Mental Model

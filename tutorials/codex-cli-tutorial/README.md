@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`openai/codex`](https://github.com/openai/codex)
-- stars: about **138k**
-- GitHub release reference: [`rust-v0.174.0`](https://github.com/openai/codex/releases/tag/rust-v0.174.0) (checked 2026-12-07; release metadata on GitHub)
+- stars: about **139k**
+- GitHub release reference: [`rust-v0.177.4`](https://github.com/openai/codex/releases/tag/rust-v0.177.4) (checked 2026-12-15; release metadata on GitHub)
 
 ## Mental Model
 
