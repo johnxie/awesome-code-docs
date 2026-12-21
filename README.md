@@ -155,6 +155,7 @@ Live GitHub market signals for high-impact open-source coding-agent and vibe-cod
 | [`sweepai/sweep`](https://github.com/sweepai/sweep) | [Sweep Tutorial](tutorials/sweep-tutorial/) | 7,697 | 2025-09-18 (453d ago) | issue-to-PR coding agent workflows and GitHub automation |
 | [`stagewise-io/stagewise`](https://github.com/stagewise-io/stagewise) | [Stagewise Tutorial](tutorials/stagewise-tutorial/) | 6,838 | 2026-12-11 (4d ago) | browser-context frontend coding agent workflows |
 | [`cloudflare/vibesdk`](https://github.com/cloudflare/vibesdk) | [VibeSDK Tutorial](tutorials/vibesdk-tutorial/) | 5,506 | 2026-10-22 (54d ago) | Cloudflare-native prompt-to-app platform architecture |
+| [ReMynd MCP](https://github.com/move37-com/remynd-mcp) | MCP server giving Claude Code, Codex, or any MCP agent local photographic memory stored on your computer by default. | - | - | - |
 
 Data source: GitHub REST API (`stargazers_count`, `pushed_at`) via `scripts/refresh_market_signals.py`.
 <!-- END: TRENDING_VIBE_CODING -->
