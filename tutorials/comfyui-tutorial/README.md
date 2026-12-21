@@ -81,8 +81,8 @@ Welcome to your journey through advanced AI image generation! This tutorial expl
 ## Current Snapshot (auto-updated)
 
 - repository: [`comfyanonymous/ComfyUI`](https://github.com/comfyanonymous/ComfyUI)
-- stars: about **151k**
-- GitHub release reference: [`v0.49.0`](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.49.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **152k**
+- GitHub release reference: [`v0.49.0`](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.49.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

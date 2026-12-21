@@ -41,8 +41,8 @@ Haystack is an open-source LLM framework by deepset for building composable AI p
 ## Current Snapshot (auto-updated)
 
 - repository: [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack)
-- stars: about **27.2k**
-- GitHub release reference: [`v3.6.0`](https://github.com/deepset-ai/haystack/releases/tag/v3.6.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **27.3k**
+- GitHub release reference: [`v3.6.0`](https://github.com/deepset-ai/haystack/releases/tag/v3.6.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

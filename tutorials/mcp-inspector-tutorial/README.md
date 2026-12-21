@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`modelcontextprotocol/inspector`](https://github.com/modelcontextprotocol/inspector)
 - stars: about **11.5k**
-- GitHub release reference: [`2.19.0`](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`2.20.0`](https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

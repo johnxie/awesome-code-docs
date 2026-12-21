@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`EveryInc/compound-engineering-plugin`](https://github.com/EveryInc/compound-engineering-plugin)
 - stars: about **26.5k**
-- GitHub release reference: [`compound-engineering-v3.40.0`](https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.40.0) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`compound-engineering-v3.41.0`](https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.41.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

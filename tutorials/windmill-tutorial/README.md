@@ -35,8 +35,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`windmill-labs/windmill`](https://github.com/windmill-labs/windmill)
-- stars: about **19.1k**
-- GitHub release reference: [`v1.909.0`](https://github.com/windmill-labs/windmill/releases/tag/v1.909.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **19.2k**
+- GitHub release reference: [`v1.918.0`](https://github.com/windmill-labs/windmill/releases/tag/v1.918.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

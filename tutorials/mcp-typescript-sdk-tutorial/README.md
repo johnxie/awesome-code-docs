@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`modelcontextprotocol/typescript-sdk`](https://github.com/modelcontextprotocol/typescript-sdk)
-- stars: about **13.9k**
-- GitHub release reference: [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **14k**
+- GitHub release reference: [`v2.6.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

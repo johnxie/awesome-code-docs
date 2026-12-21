@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`jlowin/fastmcp`](https://github.com/jlowin/fastmcp)
-- stars: about **29k**
-- GitHub release reference: [`v4.2.9`](https://github.com/jlowin/fastmcp/releases/tag/v4.2.9) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **29.1k**
+- GitHub release reference: [`v4.2.10`](https://github.com/jlowin/fastmcp/releases/tag/v4.2.10) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

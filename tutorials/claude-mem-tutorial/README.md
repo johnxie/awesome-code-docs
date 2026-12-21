@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`thedotmack/claude-mem`](https://github.com/thedotmack/claude-mem)
-- stars: about **123k**
-- GitHub release reference: [`v17.9.0`](https://github.com/thedotmack/claude-mem/releases/tag/v17.9.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **124k**
+- GitHub release reference: [`v17.18.0`](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli)
 - stars: about **110k**
-- GitHub release reference: [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v0.74.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

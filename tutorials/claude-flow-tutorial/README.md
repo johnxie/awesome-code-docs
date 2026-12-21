@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`ruvnet/claude-flow`](https://github.com/ruvnet/claude-flow)
-- stars: about **84.4k**
-- GitHub release reference: [`v3.88.0`](https://github.com/ruvnet/claude-flow/releases/tag/v3.88.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **84.9k**
+- GitHub release reference: [`v3.88.0`](https://github.com/ruvnet/claude-flow/releases/tag/v3.88.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

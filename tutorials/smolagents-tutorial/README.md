@@ -79,8 +79,8 @@ flowchart TD
 ## Current Snapshot (auto-updated)
 
 - repository: [`huggingface/smolagents`](https://github.com/huggingface/smolagents)
-- stars: about **30.8k**
-- GitHub release reference: [`v1.26.0`](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **30.9k**
+- GitHub release reference: [`v1.26.1`](https://github.com/huggingface/smolagents/releases/tag/v1.26.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Chapter Guide
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`microsoft/playwright-mcp`](https://github.com/microsoft/playwright-mcp)
-- stars: about **41k**
-- GitHub release reference: [`v0.0.87`](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **41.3k**
+- GitHub release reference: [`v0.0.88`](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

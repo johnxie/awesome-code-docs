@@ -35,7 +35,7 @@ This track focuses on:
 
 - repository: [`appsmithorg/appsmith`](https://github.com/appsmithorg/appsmith)
 - stars: about **41.4k**
-- GitHub release reference: [`v2.8.1`](https://github.com/appsmithorg/appsmith/releases/tag/v2.8.1) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v2.8.3`](https://github.com/appsmithorg/appsmith/releases/tag/v2.8.3) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

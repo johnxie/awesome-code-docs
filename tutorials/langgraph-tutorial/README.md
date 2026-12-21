@@ -76,8 +76,8 @@ Welcome to your journey through stateful multi-actor applications! This tutorial
 ## Current Snapshot (auto-updated)
 
 - repository: [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph)
-- stars: about **46.3k**
-- GitHub release reference: [`checkpointconformance==0.0.3`](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance==0.0.3) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **46.6k**
+- GitHub release reference: [`1.3.5`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`modelcontextprotocol/ruby-sdk`](https://github.com/modelcontextprotocol/ruby-sdk)
-- stars: about **979**
-- GitHub release reference: [`v1.13.1`](https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.13.1) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **983**
+- GitHub release reference: [`v1.14.0`](https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.14.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

@@ -77,7 +77,7 @@ Welcome to your journey through the HuggingFace Transformers ecosystem! This tut
 
 - repository: [`huggingface/transformers`](https://github.com/huggingface/transformers)
 - stars: about **170k**
-- GitHub release reference: [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`modelcontextprotocol/registry`](https://github.com/modelcontextprotocol/registry)
 - stars: about **7.6k**
-- GitHub release reference: [`v1.8.31`](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.31) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v1.8.41`](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.41) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

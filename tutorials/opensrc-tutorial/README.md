@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`vercel-labs/opensrc`](https://github.com/vercel-labs/opensrc)
 - stars: about **3.1k**
-- GitHub release reference: [`v0.7.3`](https://github.com/vercel-labs/opensrc/releases/tag/v0.7.3) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v0.7.3`](https://github.com/vercel-labs/opensrc/releases/tag/v0.7.3) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

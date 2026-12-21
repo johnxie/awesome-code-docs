@@ -91,7 +91,7 @@ This guide is designed for developers who already have working experience with L
 
 - repository: [`langchain-ai/langchain`](https://github.com/langchain-ai/langchain)
 - stars: about **151k**
-- GitHub release reference: [`langchain-core==1.9.5`](https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.5) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`langchain-core==1.9.6`](https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.6) (checked 2026-12-21; release metadata on GitHub)
 
 ## Chapter Guide
 

@@ -90,7 +90,7 @@ flowchart TD
 
 - repository: [`lancedb/lancedb`](https://github.com/lancedb/lancedb)
 - stars: about **12.1k**
-- GitHub release reference: [`v0.42.1`](https://github.com/lancedb/lancedb/releases/tag/v0.42.1) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v0.42.1`](https://github.com/lancedb/lancedb/releases/tag/v0.42.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Chapter Guide
 

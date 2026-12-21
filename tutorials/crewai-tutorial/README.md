@@ -75,8 +75,8 @@ Welcome to your journey through collaborative AI agent teams! This tutorial expl
 ## Current Snapshot (auto-updated)
 
 - repository: [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI)
-- stars: about **61.9k**
-- GitHub release reference: [`1.15.52`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **62.1k**
+- GitHub release reference: [`1.15.54`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

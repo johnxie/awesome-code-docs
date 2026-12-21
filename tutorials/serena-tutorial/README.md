@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`oraios/serena`](https://github.com/oraios/serena)
-- stars: about **32.2k**
-- GitHub release reference: [`v2.1.0`](https://github.com/oraios/serena/releases/tag/v2.1.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **32.4k**
+- GitHub release reference: [`v2.1.0`](https://github.com/oraios/serena/releases/tag/v2.1.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

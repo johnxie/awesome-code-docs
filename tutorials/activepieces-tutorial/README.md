@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`activepieces/activepieces`](https://github.com/activepieces/activepieces)
-- stars: about **26.1k**
-- GitHub release reference: [`0.95.0`](https://github.com/activepieces/activepieces/releases/tag/0.95.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **26.2k**
+- GitHub release reference: [`0.95.0`](https://github.com/activepieces/activepieces/releases/tag/0.95.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

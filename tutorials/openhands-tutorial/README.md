@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)
-- stars: about **95.6k**
-- GitHub release reference: [`v1.54.0`](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **96k**
+- GitHub release reference: [`v1.57.0`](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

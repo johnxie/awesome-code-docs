@@ -49,8 +49,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`SillyTavern/SillyTavern`](https://github.com/SillyTavern/SillyTavern)
-- stars: about **36.8k**
-- GitHub release reference: [`1.19.1`](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **37k**
+- GitHub release reference: [`1.20.1`](https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

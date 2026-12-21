@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`GLips/Figma-Context-MCP`](https://github.com/GLips/Figma-Context-MCP)
-- stars: about **16.4k**
-- GitHub release reference: [`v0.13.2`](https://github.com/GLips/Figma-Context-MCP/releases/tag/v0.13.2) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **16.5k**
+- GitHub release reference: [`v0.13.3`](https://github.com/GLips/Figma-Context-MCP/releases/tag/v0.13.3) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

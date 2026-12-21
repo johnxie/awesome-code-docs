@@ -80,8 +80,8 @@ Welcome to your journey through high-performance analytical databases! This tuto
 ## Current Snapshot (auto-updated)
 
 - repository: [`ClickHouse/ClickHouse`](https://github.com/ClickHouse/ClickHouse)
-- stars: about **51.5k**
-- GitHub release reference: [`v26.9.56.21-stable`](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.56.21-stable) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **51.6k**
+- GitHub release reference: [`v26.8.72.6-lts`](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.72.6-lts) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

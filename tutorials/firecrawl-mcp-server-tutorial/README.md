@@ -30,7 +30,7 @@ This track focuses on:
 
 - repository: [`firecrawl/firecrawl-mcp-server`](https://github.com/firecrawl/firecrawl-mcp-server)
 - stars: about **8.1k**
-- GitHub release reference: [`v3.36.1`](https://github.com/firecrawl/firecrawl-mcp-server/releases/tag/v3.36.1) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v3.36.1`](https://github.com/firecrawl/firecrawl-mcp-server/releases/tag/v3.36.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

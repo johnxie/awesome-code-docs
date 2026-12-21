@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`google/adk-python`](https://github.com/google/adk-python)
-- stars: about **22.7k**
-- GitHub release reference: [`v2.16.1`](https://github.com/google/adk-python/releases/tag/v2.16.1) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **22.8k**
+- GitHub release reference: [`v2.17.1`](https://github.com/google/adk-python/releases/tag/v2.17.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

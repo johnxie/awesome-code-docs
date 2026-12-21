@@ -113,8 +113,8 @@ Ready to begin? Start with [Chapter 1: Getting Started](01-getting-started.md).
 ## Current Snapshot (auto-updated)
 
 - repository: [`modelcontextprotocol/servers`](https://github.com/modelcontextprotocol/servers)
-- stars: about **92.9k**
-- GitHub release reference: [`v2.8.0`](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **93.1k**
+- GitHub release reference: [`v2.9.0`](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

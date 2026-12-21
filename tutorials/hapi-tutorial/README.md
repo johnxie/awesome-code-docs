@@ -31,8 +31,8 @@ HAPI wraps existing coding agents and adds a hub/web control plane so sessions c
 ## Current Snapshot (auto-updated)
 
 - repository: [`tiann/hapi`](https://github.com/tiann/hapi)
-- stars: about **5.6k**
-- GitHub release reference: [`v0.37.3`](https://github.com/tiann/hapi/releases/tag/v0.37.3) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **5.7k**
+- GitHub release reference: [`v0.37.3`](https://github.com/tiann/hapi/releases/tag/v0.37.3) (checked 2026-12-21; release metadata on GitHub)
 
 ## Chapter Guide
 

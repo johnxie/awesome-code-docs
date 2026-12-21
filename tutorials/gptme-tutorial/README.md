@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`gptme/gptme`](https://github.com/gptme/gptme)
 - stars: about **4.5k**
-- GitHub release reference: [`v0.39.0`](https://github.com/gptme/gptme/releases/tag/v0.39.0) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`v0.39.0`](https://github.com/gptme/gptme/releases/tag/v0.39.0) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

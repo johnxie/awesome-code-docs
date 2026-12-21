@@ -24,6 +24,7 @@ Understanding how this repo is organized makes onboarding, integration planning,
 
 - repository: [`taskade/docs`](https://github.com/taskade/docs)
 - stars: about **29**
+- GitHub release reference: [`v2026.12.1`](https://github.com/taskade/docs/releases/tag/v2026.12.1) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

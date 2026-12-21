@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`BerriAI/litellm`](https://github.com/BerriAI/litellm)
-- stars: about **65.1k**
-- GitHub release reference: [`v1.113.5`](https://github.com/BerriAI/litellm/releases/tag/v1.113.5) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **65.5k**
+- GitHub release reference: [`v1.114.2`](https://github.com/BerriAI/litellm/releases/tag/v1.114.2) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 

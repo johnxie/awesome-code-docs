@@ -118,7 +118,7 @@ Ready to begin? Start with [Chapter 1: Plugin Architecture](01-plugin-architectu
 
 - repository: [`vslinko/obsidian-outliner`](https://github.com/vslinko/obsidian-outliner)
 - stars: about **1.4k**
-- GitHub release reference: [`4.16.0`](https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.0) (checked 2026-12-15; release metadata on GitHub)
+- GitHub release reference: [`4.16.6`](https://github.com/vslinko/obsidian-outliner/releases/tag/4.16.6) (checked 2026-12-21; release metadata on GitHub)
 
 ## What You Will Learn
 

@@ -24,8 +24,8 @@ Instead of manually wiring custom integrations, you can expose Taskade operation
 ## Current Snapshot (auto-updated)
 
 - repository: [`taskade/mcp`](https://github.com/taskade/mcp)
-- stars: about **174**
-- GitHub release reference: [`taskade--v0.9.5`](https://github.com/taskade/mcp/releases/tag/taskade--v0.9.5) (checked 2026-12-15; release metadata on GitHub)
+- stars: about **176**
+- GitHub release reference: [`taskade--v0.10.2`](https://github.com/taskade/mcp/releases/tag/taskade--v0.10.2) (checked 2026-12-21; release metadata on GitHub)
 
 ## Mental Model
 
