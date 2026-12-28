@@ -163,6 +163,16 @@ flowchart TD
 | `ducktape` | Rust | S3 | MIT |
 | Custom implementation | Any | Any | N/A |
 
+### Hosted Alternatives
+
+If you don't want to run a server, some hosted caches speak the same API, so only the environment variables change. For example, [Depot Cache](https://depot.dev/docs/cache/integrations/turbo) (commercial) works from laptops and CI:
+
+```bash
+export TURBO_API="https://cache.depot.dev"
+export TURBO_TOKEN="your-depot-api-token"
+export TURBO_TEAM="your-depot-org-id"
+```
+
 ### Setting Up `turborepo-remote-cache` (Node.js)
 
 ```bash
