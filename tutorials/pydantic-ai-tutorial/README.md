@@ -42,8 +42,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai)
-- stars: about **21.9k**
-- GitHub release reference: [`v2.83.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **22k**
+- GitHub release reference: [`v2.85.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## What You Will Learn
 

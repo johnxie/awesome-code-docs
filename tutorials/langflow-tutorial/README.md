@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`langflow-ai/langflow`](https://github.com/langflow-ai/langflow)
-- stars: about **157k**
-- GitHub release reference: [`v1.14.1`](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **158k**
+- GitHub release reference: [`v1.14.1`](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

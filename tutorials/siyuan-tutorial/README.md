@@ -73,8 +73,8 @@ Welcome to your journey through SiYuan's architecture! This tutorial explores ho
 ## Current Snapshot (auto-updated)
 
 - repository: [`siyuan-note/siyuan`](https://github.com/siyuan-note/siyuan)
-- stars: about **47.8k**
-- GitHub release reference: [`v3.9.0`](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **47.9k**
+- GitHub release reference: [`v3.9.1`](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1) (checked 2026-12-28; release metadata on GitHub)
 
 ## What You Will Learn
 

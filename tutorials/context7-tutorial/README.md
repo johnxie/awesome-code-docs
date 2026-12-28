@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`upstash/context7`](https://github.com/upstash/context7)
-- stars: about **66.8k**
-- GitHub release reference: [`@upstash/context7-mcp@4.9.15`](https://github.com/upstash/context7/releases/tag/@upstash/context7-mcp@4.9.15) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **67.1k**
+- GitHub release reference: [`@upstash/context7-mcp@4.9.20`](https://github.com/upstash/context7/releases/tag/@upstash/context7-mcp@4.9.20) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

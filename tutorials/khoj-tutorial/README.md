@@ -41,8 +41,8 @@ Khoj is an open-source AI personal assistant that transforms your scattered note
 ## Current Snapshot (auto-updated)
 
 - repository: [`khoj-ai/khoj`](https://github.com/khoj-ai/khoj)
-- stars: about **38.5k**
-- GitHub release reference: [`2.0.0`](https://github.com/khoj-ai/khoj/releases/tag/2.0.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **38.6k**
+- GitHub release reference: [`2.0.0`](https://github.com/khoj-ai/khoj/releases/tag/2.0.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

@@ -44,7 +44,7 @@ This comprehensive tutorial will guide you through PhotoPrism, a powerful AI-pow
 
 - repository: [`photoprism/photoprism`](https://github.com/photoprism/photoprism)
 - stars: about **40.6k**
-- GitHub release reference: [`261029-963b58c50`](https://github.com/photoprism/photoprism/releases/tag/261029-963b58c50) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`261223-0b3d1d45a`](https://github.com/photoprism/photoprism/releases/tag/261223-0b3d1d45a) (checked 2026-12-28; release metadata on GitHub)
 
 ## 📚 Tutorial Chapters
 

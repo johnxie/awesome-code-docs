@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`shotgun-sh/shotgun`](https://github.com/shotgun-sh/shotgun)
 - stars: about **688**
-- GitHub release reference: [`0.13.0`](https://github.com/shotgun-sh/shotgun/releases/tag/0.13.0) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`0.13.0`](https://github.com/shotgun-sh/shotgun/releases/tag/0.13.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`modelcontextprotocol/swift-sdk`](https://github.com/modelcontextprotocol/swift-sdk)
 - stars: about **1.7k**
-- GitHub release reference: [`1.0.0`](https://github.com/modelcontextprotocol/swift-sdk/releases/tag/1.0.0) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`1.0.0`](https://github.com/modelcontextprotocol/swift-sdk/releases/tag/1.0.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

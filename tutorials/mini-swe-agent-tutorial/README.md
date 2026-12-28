@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`SWE-agent/mini-swe-agent`](https://github.com/SWE-agent/mini-swe-agent)
-- stars: about **10.7k**
-- GitHub release reference: [`v3.1.0`](https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **11k**
+- GitHub release reference: [`v3.1.0`](https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

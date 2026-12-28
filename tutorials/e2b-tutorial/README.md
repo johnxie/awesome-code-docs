@@ -31,8 +31,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B)
-- stars: about **15.3k**
-- GitHub release reference: [`e2b@2.68.0`](https://github.com/e2b-dev/E2B/releases/tag/e2b@2.68.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **15.4k**
+- GitHub release reference: [`@e2b/acp-python@0.1.5`](https://github.com/e2b-dev/E2B/releases/tag/@e2b/acp-python@0.1.5) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

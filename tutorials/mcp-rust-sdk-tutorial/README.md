@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`modelcontextprotocol/rust-sdk`](https://github.com/modelcontextprotocol/rust-sdk)
 - stars: about **4.3k**
-- GitHub release reference: [`rmcp-v3.16.0`](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.16.0) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`rmcp-v3.17.1`](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.17.1) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

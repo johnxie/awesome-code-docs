@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`gptme/gptme`](https://github.com/gptme/gptme)
-- stars: about **4.5k**
-- GitHub release reference: [`v0.39.0`](https://github.com/gptme/gptme/releases/tag/v0.39.0) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **4.6k**
+- GitHub release reference: [`v0.41.1`](https://github.com/gptme/gptme/releases/tag/v0.41.1) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

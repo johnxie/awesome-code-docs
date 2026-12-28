@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`strands-agents/sdk-python`](https://github.com/strands-agents/sdk-python)
 - stars: about **9.6k**
-- GitHub release reference: [`harness-cli/v0.7.1`](https://github.com/strands-agents/sdk-python/releases/tag/harness-cli/v0.7.1) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`typescript/v1.30.0`](https://github.com/strands-agents/sdk-python/releases/tag/typescript/v1.30.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

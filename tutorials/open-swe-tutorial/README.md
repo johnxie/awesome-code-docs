@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`langchain-ai/open-swe`](https://github.com/langchain-ai/open-swe)
-- stars: about **11.3k**
-- GitHub release reference: [`desktop-v0.3.29`](https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.29) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **11.4k**
+- GitHub release reference: [`desktop-v0.3.31`](https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.31) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

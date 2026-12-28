@@ -71,7 +71,7 @@ Welcome to your journey through LangChain! This tutorial is structured to take y
 
 - repository: [`langchain-ai/langchain`](https://github.com/langchain-ai/langchain)
 - stars: about **151k**
-- GitHub release reference: [`langchain-core==1.9.6`](https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.6) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`langchain-core==1.9.7`](https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.7) (checked 2026-12-28; release metadata on GitHub)
 
 ## What You Will Learn
 

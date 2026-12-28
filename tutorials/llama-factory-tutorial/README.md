@@ -81,7 +81,7 @@ Welcome to your journey through unified LLM training! This tutorial explores how
 
 - repository: [`hiyouga/LLaMA-Factory`](https://github.com/hiyouga/LLaMA-Factory)
 - stars: about **76.7k**
-- GitHub release reference: [`v0.9.5`](https://github.com/hiyouga/LLaMA-Factory/releases/tag/v0.9.5) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`v0.9.5`](https://github.com/hiyouga/LLaMA-Factory/releases/tag/v0.9.5) (checked 2026-12-28; release metadata on GitHub)
 
 ## What You Will Learn
 

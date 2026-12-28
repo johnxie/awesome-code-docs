@@ -28,8 +28,8 @@ This track focuses on:
 ## Current Snapshot (auto-updated)
 
 - repository: [`openai/openai-python`](https://github.com/openai/openai-python)
-- stars: about **32.4k**
-- GitHub release reference: [`v3.74.1`](https://github.com/openai/openai-python/releases/tag/v3.74.1) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **32.5k**
+- GitHub release reference: [`v3.76.1`](https://github.com/openai/openai-python/releases/tag/v3.76.1) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

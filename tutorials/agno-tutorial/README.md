@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`agno-agi/agno`](https://github.com/agno-agi/agno)
 - stars: about **43.6k**
-- GitHub release reference: [`v3.3.5`](https://github.com/agno-agi/agno/releases/tag/v3.3.5) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`v3.3.6`](https://github.com/agno-agi/agno/releases/tag/v3.3.6) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

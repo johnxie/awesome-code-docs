@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`musistudio/claude-code-router`](https://github.com/musistudio/claude-code-router)
 - stars: about **38.7k**
-- GitHub release reference: [`v3.1.6`](https://github.com/musistudio/claude-code-router/releases/tag/v3.1.6) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`v3.1.6`](https://github.com/musistudio/claude-code-router/releases/tag/v3.1.6) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 

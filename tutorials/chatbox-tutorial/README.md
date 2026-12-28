@@ -74,8 +74,8 @@ Welcome to your journey through modern AI chat interface development! This tutor
 ## Current Snapshot (auto-updated)
 
 - repository: [`Bin-Huang/chatbox`](https://github.com/Bin-Huang/chatbox)
-- stars: about **42.8k**
-- GitHub release reference: [`v1.25.1`](https://github.com/Bin-Huang/chatbox/releases/tag/v1.25.1) (checked 2026-12-21; release metadata on GitHub)
+- stars: about **42.9k**
+- GitHub release reference: [`v1.25.2`](https://github.com/Bin-Huang/chatbox/releases/tag/v1.25.2) (checked 2026-12-28; release metadata on GitHub)
 
 ## What You Will Learn
 

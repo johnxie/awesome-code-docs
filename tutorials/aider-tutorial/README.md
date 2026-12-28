@@ -29,7 +29,7 @@ This track focuses on:
 
 - repository: [`Aider-AI/aider`](https://github.com/Aider-AI/aider)
 - stars: about **50.6k**
-- GitHub release reference: [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) (checked 2026-12-21; release metadata on GitHub)
+- GitHub release reference: [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) (checked 2026-12-28; release metadata on GitHub)
 
 ## Mental Model
 
