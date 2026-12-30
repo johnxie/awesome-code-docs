@@ -19,6 +19,13 @@ Perplexica<sup>[View Repo](https://github.com/ItzCrazyKns/Perplexica)</sup> is a
 
 Perplexica combines the power of large language models with web search capabilities to provide comprehensive, contextual answers to complex queries, making it an excellent tool for research and information discovery.
 
+> **Project update.** Perplexica was renamed to **Vane** in 2026. The repository is now
+> [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) (the old URL redirects there) and the
+> published Docker image is `itzcrazykns1337/vane`. [Chapter 1](01-getting-started.md) has been
+> updated to the current install - the published image bundles SearXNG, and configuration moved
+> from a `.env` file to the setup screen at http://localhost:3000. The later chapters describe
+> the pre-rename architecture and are left as they are.
+
 
 ## Mental Model
 
