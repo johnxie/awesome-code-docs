@@ -1,17 +1,22 @@
 ---
 layout: default
-title: "Chapter 1: Getting Started with Perplexica"
+title: "Chapter 1: Getting Started with Vane (formerly Perplexica)"
 parent: "Perplexica Tutorial"
 nav_order: 1
 ---
 
-# Chapter 1: Getting Started with Perplexica
+# Chapter 1: Getting Started with Vane (formerly Perplexica)
 
-Welcome to Perplexica! If you've ever wished for a search engine that truly understands your questions and provides comprehensive, AI-powered answers, you're in the right place. Perplexica represents the future of intelligent search - combining web search with AI analysis for contextual, conversational answers.
+Welcome to Vane! If you've ever wished for a search engine that truly understands your questions and provides comprehensive, AI-powered answers, you're in the right place. Vane - formerly known as Perplexica - represents the future of intelligent search - combining web search with AI analysis for contextual, conversational answers.
 
-## What Makes Perplexica Special?
+> **Project update.** Perplexica was renamed to Vane in 2026. The repository is now
+> [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) (the old URL redirects there) and the
+> published Docker image is `itzcrazykns1337/vane`. This chapter has been updated to the current
+> install; the later chapters describe the pre-rename architecture.
 
-Perplexica revolutionizes search by:
+## What Makes Vane Special?
+
+Vane does this by:
 
 - **AI-Powered Analysis** - Uses LLMs to understand and analyze search queries
 - **Web Scraping Integration** - Gathers information from multiple sources
@@ -20,57 +25,55 @@ Perplexica revolutionizes search by:
 - **Open Source** - Transparent and customizable search technology
 - **Research Assistant** - Perfect for in-depth research and complex queries
 
-## Installing Perplexica
+## Installing Vane
 
 ### Prerequisites
 
 Before getting started, ensure you have:
 - Docker and Docker Compose
-- Node.js 18+
-- Python 3.8+
-- At least 8GB RAM
-- API keys for AI providers (OpenAI, Anthropic, etc.)
+- A model provider: an API key (OpenAI, Anthropic, Gemini, Groq, ...) or a local Ollama endpoint
+- Enough memory for the container, and for the model itself if you run one locally. There is
+  no single "Vane needs X GB" figure - it depends on the model you pick.
 
 ### Installation Steps
 
+The published image bundles SearXNG, so there is no separate search engine to install and no
+second port to open:
+
+```bash
+# Run the published image
+docker run -d --restart unless-stopped -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest
+```
+
+Or with the upstream compose file:
+
 ```bash
 # Clone the repository
-git clone https://github.com/ItzCrazyKns/Perplexica.git
-cd Perplexica
-
-# Copy environment file
-cp .env.example .env
-
-# Edit .env with your API keys
-nano .env
+git clone https://github.com/ItzCrazyKns/Vane.git
+cd Vane
 
 # Start with Docker Compose
-docker-compose up -d
+docker compose up -d
 ```
 
-### Environment Configuration
+### Configuration
 
-```env
-# AI Provider Configuration
-OPENAI_API_KEY=your-openai-key
-ANTHROPIC_API_KEY=your-anthropic-key
+There is no `.env` file and no `config.toml` - both were removed upstream. Configuration happens
+in the setup screen at http://localhost:3000, where you add your model provider and choose the
+search modes you want.
 
-# Search Configuration
-SEARXNG_URL=http://localhost:8080
-TAVILY_API_KEY=your-tavily-key
-
-# Database
-DATABASE_URL=postgresql://user:password@localhost:5432/perplexica
-```
+For a step-by-step write-up with a check after each step, see the
+[install guide](https://vaneai.org/install/). It is not affiliated with the Vane project; it is
+independent notes.
 
 ## Your First Search Query
 
-Once Perplexica is running:
+Once Vane is running:
 
 1. Open your browser to `http://localhost:3000`
 2. You'll see the clean search interface
 3. Try a complex query: "What are the latest developments in quantum computing?"
-4. Watch as Perplexica analyzes, searches, and synthesizes the answer
+4. Watch as Vane analyzes, searches, and synthesizes the answer
 
 ## Understanding the Interface
 
@@ -78,15 +81,20 @@ Once Perplexica is running:
 
 - **Search Box**: Natural language query input
 - **Results Panel**: AI-synthesized answers with sources
-- **Source Citations**: Links to original sources with credibility scores
+- **Source Citations**: Links to the original sources behind the answer
 - **Follow-up Suggestions**: Related questions to explore
 - **Conversation History**: Previous queries and answers
 
-### Search Modes
+### Search Sources
 
-- **Research Mode**: Deep analysis with multiple sources
-- **Quick Answer**: Fast responses for simple queries
-- **Conversational**: Follow-up questions in context
+Vane classifies the query and searches the sources it needs:
+
+- **Web**: General web search
+- **Discussions**: Forum and discussion threads
+- **Academic**: Academic papers and research
+
+Image and video search are available as separate actions, and the optimisation mode
+(speed, balanced, quality) is set in the settings.
 
 ## Sample Queries to Try
 
@@ -111,22 +119,26 @@ Compare the advantages and disadvantages of GraphQL vs REST APIs
 
 **Container Won't Start**
 - Check Docker installation
-- Verify port availability (3000, 5432)
-- Review logs: `docker-compose logs`
+- Verify port availability (3000)
+- Review logs: `docker compose logs`
 
 **API Errors**
-- Verify API keys in .env
+- Verify the model provider keys in the setup screen
 - Check API rate limits
 - Ensure correct model names
 
 **Search Not Working**
-- Confirm SearXNG is running
+- SearXNG is bundled into the image and runs inside the container, so there is no separate
+  service to start
 - Check internet connectivity
-- Review search provider configuration
+- Review search provider configuration. If Vane answers but every response comes back with
+  no sources and no error, and you pointed it at your own SearXNG instance, that instance
+  needs its JSON output format enabled - see
+  [the SearXNG notes](https://vaneai.org/searxng/)
 
 ## Next Steps
 
-Congratulations on setting up your AI search engine! In the next chapter, we'll dive into the architecture that makes Perplexica tick.
+Congratulations on setting up your AI search engine! In the next chapter, we'll dive into the architecture that makes Vane tick.
 
 **Ready to explore the architecture? Continue to [Chapter 2: Search Engine Architecture](02-search-architecture.md)**
 
